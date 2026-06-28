@@ -1,0 +1,18 @@
+# Dependency directories
+node_modules/
+backend/target/
+.maven/
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Build outputs
+build/
+dist/
+out/

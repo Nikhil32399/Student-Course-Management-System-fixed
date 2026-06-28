@@ -1,0 +1,97 @@
+:root {
+  --primary-color: #4f46e5;
+  --primary-hover: #4338ca;
+  --secondary-color: #06b6d4;
+  --dark-color: #0f172a;
+  --light-color: #f8fafc;
+  --gray-color: #64748b;
+  --border-radius: 12px;
+  --transition: all 0.3s ease;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 600;
+}
+
+/* Glassmorphism card effects */
+.dashboard-card {
+  border: none !important;
+  border-radius: var(--border-radius);
+  background: #ffffff;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  transition: var(--transition);
+}
+
+.dashboard-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+}
+
+.card-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  font-size: 24px;
+}
+
+/* Sidebar Custom Styling */
+.sidebar {
+  background-color: var(--dark-color);
+  min-height: 100vh;
+  color: #fff;
+}
+
+.sidebar .nav-link {
+  color: #94a3b8;
+  padding: 12px 20px;
+  border-radius: 8px;
+  margin: 4px 8px;
+  transition: var(--transition);
+}
+
+.sidebar .nav-link:hover, .sidebar .nav-link.active {
+  background-color: rgb(255 255 255 / 0.1);
+  color: #fff;
+}
+
+.sidebar .nav-link i {
+  margin-right: 12px;
+}
+
+/* Data Table Styling */
+.table-responsive {
+  border-radius: var(--border-radius);
+  overflow: hidden;
+}
+
+.table {
+  margin-bottom: 0 !important;
+}
+
+.table th {
+  background-color: #f8fafc !important;
+  color: #475569 !important;
+  font-weight: 600 !important;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  padding: 14px 16px !important;
+}
+
+.table td {
+  padding: 14px 16px !important;
+  vertical-align: middle;
+}
